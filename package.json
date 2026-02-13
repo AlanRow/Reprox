@@ -1,0 +1,16 @@
+{
+  "name": "reprox",
+  "version": "1.0.0",
+  "description": "Reactive simple implementation, inspired by Vue & Proxy",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "js",
+    "reactivity"
+  ],
+  "author": "Alan Row",
+  "license": "MIT"
+}
